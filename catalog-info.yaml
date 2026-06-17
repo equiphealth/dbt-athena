@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dbt-athena
+  description: The athena adapter plugin for dbt (https://getdbt.com)
+  annotations:
+    github.com/project-slug: equiphealth/dbt-athena
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: job
+  lifecycle: production
+  owner: group:default/platform-team
